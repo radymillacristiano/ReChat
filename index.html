@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReChat — Guia de reciclagem</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #edf3e9; color: #16332a; font: 1rem/1.55 system-ui, sans-serif; }
+    main { width: min(46rem, 100% - 2rem); margin: 6vh auto; }
+    h1 { font-size: clamp(2.5rem, 9vw, 4rem); letter-spacing: -.07em; margin: 0; }
+    header p { margin: 0 0 1.5rem; }
+    section { background: #fff; padding: clamp(1rem, 4vw, 2rem); border-radius: 1rem; }
+    #messages { max-height: 50vh; overflow-y: auto; }
+    #messages p { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 .75rem; padding: .75rem 1rem; background: #f2f5f0; border-radius: .65rem; }
+    #messages p.user { background: #e0eee6; margin-left: 1.25rem; }
+    label { display: block; margin: 1rem 0 .35rem; font-weight: 600; }
+    textarea { width: 100%; min-height: 5rem; resize: vertical; padding: .75rem; font: inherit; border: 1px solid #53746a; border-radius: .55rem; }
+    button { font: inherit; font-weight: 650; padding: .55rem 1.1rem; margin-top: .5rem; border-radius: .55rem; border: 0; background: #175740; color: white; cursor: pointer; }
+    button:disabled { opacity: .65; cursor: wait; }
+    #status { margin: .5rem 0 0; }
+    #status:empty { margin: 0; }
+  </style>
+  <script src="/chat.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>ReChat ♻️</h1>
+      <p>Seu guia para reciclar, reutilizar e descartar resíduos.</p>
+    </header>
+    <section aria-label="Chat de reciclagem">
+      <div id="messages" role="log" aria-label="Conversa">
+        <p>Olá! Como posso ajudar? Experimente perguntar “Onde descartar pilhas usadas?”</p>
+      </div>
+      <form>
+        <label for="question">Sua pergunta</label>
+        <textarea id="question" maxlength="1500" required></textarea>
+        <button type="submit">Enviar</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
