@@ -13,16 +13,6 @@ Em um mundo onde os impactos das atividades humanas no meio ambiente são cada v
 - Google Gemini & AI Studio
 - Python
 
-### Publicar na Vercel
-
-1. Importe este repositório na [Vercel](https://vercel.com/new) ou vincule-o ao projeto ReChat existente. Use a raiz do repositório.
-2. Em **Settings → Environment Variables**, adicione `GEMINI_API_KEY` com uma chave do [Google AI Studio](https://ai.google.dev/gemini-api/docs/api-key). Selecione **Production** e também **Preview** se for testar um pull request.
-3. Faça o deploy após salvar a variável. Abra a URL do projeto e envie uma pergunta pelo chat.
-
-O modelo padrão é `gemini-3.1-flash-lite`. Para trocar de modelo, defina `GEMINI_MODEL` na Vercel e faça um novo deploy. A chave fica apenas no servidor. Em um deploy público, os visitantes compartilham a cota da chave.
-
-A página usa `POST /api/chat` com JSON como `{"messages":[{"role":"user","text":"Como descartar pilhas?"}]}`. O retorno é `{"reply":"..."}`. Para incluir contexto, envie até quatro pares alternados de mensagens `user` e `model` antes da pergunta final.
-
 ### Testar no Google Colab
 
 1. Abra o [notebook no Colab](https://colab.research.google.com/github/radymillacristiano/ReChat/blob/main/ImersaoIA_Alura_ReChat.ipynb).
